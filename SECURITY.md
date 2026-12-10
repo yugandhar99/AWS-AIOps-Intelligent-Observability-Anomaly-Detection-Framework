@@ -1,5 +1,5 @@
 # Security Policy
-
+ 
 ## Reporting a Vulnerability
 
 If you discover a security vulnerability in this project, please report it responsibly to your internal security operations team or repository administrator with:
